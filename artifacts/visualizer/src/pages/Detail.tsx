@@ -7,6 +7,7 @@ import ReactMarkdown from "react-markdown";
 import { VISUALIZER_REGISTRY } from "@/visualizations/registry";
 import { ReactArchitectureOverview } from "@/components/overviews/ReactArchitectureOverview";
 import { UniversalOverview } from "@/components/overviews/UniversalOverview";
+import Comments from "@/components/Comments";
 import NotFound from "./not-found";
 import { getContentReferences } from "@/data/content/references";
 
@@ -376,6 +377,8 @@ export default function Detail() {
           </div>
         )}
       </section>
+
+      <Comments term={`${categoryMeta.path}/${item.slug}`} />
     </div>
   );
 }
